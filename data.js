@@ -1,0 +1,35 @@
+// data.js — рецепттер тізімі (массив объектілер)
+// Кейін бұл деректер серверден / базадан келеді
+
+const recipes = [
+    { id: 1, name: "Көкөніс салаты", category: "Түскі ас", time: 15, level: "Оңай",
+      image: "images/photo-1512621776951-a57141f2eefd.jpg",
+      text: "Қызанақ, қияр, жапырақты көк және жеңіл тұздық.", link: "details.html#salad" },
+    { id: 2, name: "Көк шөпті паста", category: "Түскі ас", time: 25, level: "Оңай",
+      image: "images/photo-1473093295043-cdd812d0e601.jpg",
+      text: "Макарон, зәйтүн майы және хош иісті көк шөптер.", link: "details.html#pasta" },
+    { id: 3, name: "Үй пиццасы", category: "Кешкі ас", time: 40, level: "Орташа",
+      image: "images/photo-1579751626657-72bc17010498.jpg",
+      text: "Қамыр, қызанақ тұздығы, ірімшік және көкөністер.", link: "details.html#pizza" },
+    { id: 4, name: "Көкөніс сорпасы", category: "Кешкі ас", time: 35, level: "Оңай",
+      image: "images/photo-1547592180-85f173990554.jpg",
+      text: "Картоп, сәбіз, пияз және басқа көкөністерден жасалған сорпа.", link: "details.html#soup" },
+    { id: 5, name: "Жемісті йогурт", category: "Таңғы ас", time: 10, level: "Оңай",
+      image: "images/photo-1488477181946-6428a0291777.jpg",
+      text: "Йогурт, жемістер және сұлы үлпектерінен жасалған жеңіл ас.", link: "details.html#yogurt" },
+    { id: 6, name: "Шоколадты торт", category: "Десерт", time: 60, level: "Орташа",
+      image: "images/photo-1578985545062-69928b1d9587.jpg",
+      text: "Шоколад дәмі бар, шайға арналған үй десерті.", link: "details.html#cake" },
+    { id: 7, name: "Құймақ", category: "Таңғы ас", time: 20, level: "Оңай",
+      image: "images/photo-1567620905732-2d1ec7ab7445.jpg",
+      text: "Сүт, жұмыртқа және ұннан жасалған жұқа құймақтар.", link: "" },
+    { id: 8, name: "Палау", category: "Кешкі ас", time: 90, level: "Қиын",
+      image: "images/photo-1633945274405-b6c8069047b0.jpg",
+      text: "Күріш, ет, сәбіз және пияздан жасалған дәстүрлі тағам.", link: "" },
+    { id: 9, name: "Омлет", category: "Таңғы ас", time: 10, level: "Оңай",
+      image: "images/photo-1510693206972-df098062cb71.jpg",
+      text: "Жұмыртқа, сүт және көк шөптен жасалған жылдам таңғы ас.", link: "" },
+    { id: 10, name: "Жеміс салаты", category: "Десерт", time: 10, level: "Оңай",
+      image: "images/photo-1564093497595-593b96d80180.jpg",
+      text: "Алма, банан, жүзім және аздап бал.", link: "" }
+];

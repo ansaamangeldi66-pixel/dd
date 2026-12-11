@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дәмді ас — пайдалы тағам</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/common.js" defer></script>
+    <script src="js/faq.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="header-inner">
+        <a class="logo" href="index.html">Дәмді ас</a>
+
+        <button class="burger" id="burger" type="button" aria-label="Мәзір" aria-controls="menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+        <button class="theme-btn" id="themeBtn" type="button" aria-label="Қараңғы тақырып" aria-pressed="false" title="Тақырыпты ауыстыру">🌙</button>
+
+        <nav class="navigation" id="menu" aria-label="Негізгі мәзір">
+            <a href="index.html">Басты бет</a>
+            <a href="recipes.html">Рецепттер</a>
+            <a href="details.html">Дайындау жолы</a>
+            <a href="healthy.html" class="active" aria-current="page">Пайдалы тағам</a>
+            <a href="share.html">Рецепт ұсыну</a>
+        </nav>
+    </div>
+</header>
+
+<main class="healthy-page">
+    <h1 class="page-title">Түрлі тағам — бай мәзір</h1>
+    <section class="healthy-intro">
+        <div class="healthy-container healthy-intro-inner">
+            <div class="healthy-intro-text">
+                <h2>Апталық мәзірді жоспарлау</h2>
+                <p>Пайдалы тамақтану үшін күнделікті мәзірге әртүрлі өнімдерді қосып, жақсы әдеттер қалыптастыр.</p>
+            </div>
+            <img class="healthy-intro-photo" src="images/u-f3529a271245823ad5a55caa3572f7f8.jpg" alt="Көкөніс салаты">
+        </div>
+    </section>
+
+    <section class="healthy-habits">
+        <div class="healthy-container healthy-habits-inner">
+            <div class="healthy-habits-heading">
+                <h2>Пайдалы тамақтанудың 4 қарапайым әдеті</h2>
+                <p>Бұл кеңестерді күнделікті қолдануға болады.</p>
+            </div>
+            <div class="habit-list">
+                <article class="habit">
+                    <span>01</span>
+                    <h3>Көкөністерді пайдалан</h3>
+                    <p>Тағамдарға түрлі көкөністер мен көк шөптер қос.</p>
+                </article>
+                <article class="habit">
+                    <span>02</span>
+                    <h3>Өнімдерді алмастыр</h3>
+                    <p>Күріш, сұлы және қарақұмықты кезектестір.</p>
+                </article>
+                <article class="habit">
+                    <span>03</span>
+                    <h3>Суды ұмытпа</h3>
+                    <p>Күні бойы су ішуді әдетке айналдыр.</p>
+                </article>
+                <article class="habit">
+                    <span>04</span>
+                    <h3>Алдын ала жоспарла</h3>
+                    <p>Апталық мәзірді алдын ала ойластыр.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="healthy-daily">
+        <div class="healthy-container">
+            <h2>Бір күндік мәзір</h2>
+            <p>Күнделікті тамақтануға арналған қарапайым мысал.</p>
+            <div class="menu-list">
+                <article class="menu-item">
+                    <span class="menu-time">08:00</span>
+                    <div><h3>Таңғы ас</h3><p>Сұлы ботқасы, жеміс және су.</p></div>
+                </article>
+                <article class="menu-item">
+                    <span class="menu-time">13:00</span>
+                    <div><h3>Түскі ас</h3><p>Көкөніс сорпасы және негізгі тағам.</p></div>
+                </article>
+                <article class="menu-item">
+                    <span class="menu-time">16:00</span>
+                    <div><h3>Жеңіл ас</h3><p>Йогурт немесе жеміс.</p></div>
+                </article>
+                <article class="menu-item">
+                    <span class="menu-time">19:00</span>
+                    <div><h3>Кешкі ас</h3><p>Көкөністермен дайындалған тағам.</p></div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section section-wrap">
+        <h2>Жиі қойылатын сұрақтар</h2>
+        <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-1">Күніне қанша су ішу керек? <span>+</span></button>
+            <div class="faq-answer" id="faq-answer-1" hidden><p>Ересек адамға күніне шамамен 1,5–2 литр су ішу ұсынылады.</p></div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2">Таңғы асты өткізіп алуға бола ма? <span>+</span></button>
+            <div class="faq-answer" id="faq-answer-2" hidden><p>Жоқ, таңғы ас күнге қуат береді. Жеңіл болса да, міндетті түрде іш.</p></div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3">Тәтті тағамды мүлде жеуге болмай ма? <span>+</span></button>
+            <div class="faq-answer" id="faq-answer-3" hidden><p>Болады, бірақ аз мөлшерде. Жемістер — ең жақсы тәтті тағам.</p></div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-4">Кешкі асты қашан ішкен дұрыс? <span>+</span></button>
+            <div class="faq-answer" id="faq-answer-4" hidden><p>Ұйықтардан 2–3 сағат бұрын ішкен жөн.</p></div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div>
+            <h3>Дәмді ас</h3>
+            <p>Күн сайын жаңа дәм мен жаңа идея.</p>
+        </div>
+        <div>
+            <h3>Сайт бөлімдері</h3>
+            <a href="index.html">Басты бет</a>
+            <a href="recipes.html">Рецепттер</a>
+            <a href="details.html">Дайындау жолы</a>
+        </div>
+        <div>
+            <h3>Қосымша</h3>
+            <a href="healthy.html">Пайдалы тағам</a>
+            <a href="share.html">Рецепт ұсыну</a>
+            <a href="mailto:info@damdias.kz">info@damdias.kz</a>
+            <div class="social-links">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a>
+            </div>
+        </div>
+    </div>
+    <p class="copyright">© 2026 Дәмді ас. Барлық құқық қорғалған.</p>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Жоғары">↑</button>
+
+</body>
+</html>
